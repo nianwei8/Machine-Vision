@@ -1,0 +1,14 @@
+{
+  "项目名称": "共享单车目标检测 (YOLOv8)",
+  "完成时间": "2025-12-27 14:08:45",
+  "输入图像": "D:\\Machine Vision\\project4\\show.png",
+  "输出图像": [
+    "D:\\Machine Vision\\project4\\out.png",
+    "D:\\Machine Vision\\project4\\out_detailed.png"
+  ],
+  "检测数量": 1,
+  "使用模型": "YOLOv8n (COCO预训练)",
+  "设备": "cuda",
+  "检测置信度阈值": 0.25,
+  "状态": "成功完成"
+}

@@ -1,0 +1,11 @@
+
+    # Bike Dataset YAML
+    path: D:\Machine Vision\project4\bike_dataset  # dataset root dir
+    train: images/train  # train images (relative to 'path')
+    val: images/val      # val images (relative to 'path')
+
+    # Classes
+    names:
+      0: bicycle
+      1: motorcycle  # 有时共享单车被识别为摩托车
+        
